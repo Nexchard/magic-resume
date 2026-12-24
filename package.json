@@ -29,6 +29,7 @@
     "install:playwright": "playwright install chromium"
   },
   "dependencies": {
+    "@cloudflare/puppeteer": "^3.0.0",
     "@google/generative-ai": "^0.24.1",
     "@heroui/checkbox": "^2.3.30",
     "@heroui/date-input": "^2.3.30",

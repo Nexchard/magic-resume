@@ -9,3 +9,6 @@ keep_names = false
 [assets]
 directory = "dist/client"
 html_handling = "none"
+
+[browser]
+binding = "BROWSER"
